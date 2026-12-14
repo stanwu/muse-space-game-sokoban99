@@ -1,4 +1,4 @@
-# muse-space-game-sokoban99
+# 推箱子 Sokoban 99 — Muse Space 遊戲
 
 推箱子 Sokoban 遊戲，Muse space 版本。99 關原創關卡，逐關經 A* 推箱求解器驗證可解，pixel art 雙主題，8-bit 音效與 chiptune 音樂即時合成，音樂預設關閉。進度、最佳成績與每關進行中棋盤存在空間自己的資料庫。
 
