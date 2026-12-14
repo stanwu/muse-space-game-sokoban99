@@ -37,14 +37,16 @@ const stateResponse = z.object({
   theme: z.enum(["dmg", "color"]),
   soundOn: z.boolean(),
   musicOn: z.boolean(),
-  best: z.array(
-    z.object({
-      level: z.number(),
-      bestMoves: z.number(),
-      bestPushes: z.number(),
-    }),
-  ),
-  progress: z.array(progressState.extend({ level: z.number() })),
+  best: z
+    .array(
+      z.object({
+        level: z.number(),
+        bestMoves: z.number(),
+        bestPushes: z.number(),
+      }),
+    )
+    .max(TOTAL_LEVELS),
+  progress: z.array(progressState.extend({ level: z.number() })).max(TOTAL_LEVELS),
 });
 
 type StateResponse = z.infer<typeof stateResponse>;

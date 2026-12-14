@@ -41,7 +41,7 @@
 
 - 原始碼無外部網路存取命令：無 fetch、XMLHttpRequest、WebSocket、sendBeacon、curl、wget 或外部網址。唯一通訊是空間 SDK 對自己 server actions 的內部呼叫，存進度用。
 - 無密鑰、token、密碼、個人信箱或本機絕對路徑。不含存檔資料庫、進度、node_modules 或建置產物。
-- 直接相依套件版本全部精確鎖定，repo 不附 lockfile，傳遞相依由建置環境解析：React 與 React DOM 19.2.5、TanStack React Query 5.100.10、Drizzle ORM 0.45.2、Zod 4.4.3，開發相依為 TypeScript、Tailwind CSS 與型別定義。Python 工具只有標準函式庫。
+- 直接相依套件版本全部精確鎖定，repo 不附 lockfile，傳遞相依由建置環境解析：React 與 React DOM 19.2.5、TanStack React Query 5.100.10、Drizzle ORM 0.45.2、Zod 4.6.6，開發相依為 TypeScript、Tailwind CSS 與型別定義。Python 工具只有標準函式庫。
 - `@hatch/space-sdk` 由 Muse 空間建置環境提供，不含在本 repo，也不在公開套件庫。安裝時不要下載同名不明套件。
 
 ## 授權
