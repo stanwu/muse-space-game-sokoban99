@@ -1,0 +1,695 @@
+[
+ {
+  "size": "8x5",
+  "boxes": 1,
+  "min_pushes": 2,
+  "expansions": 2,
+  "level": 1
+ },
+ {
+  "size": "8x6",
+  "boxes": 1,
+  "min_pushes": 3,
+  "expansions": 3,
+  "level": 2
+ },
+ {
+  "size": "9x6",
+  "boxes": 2,
+  "min_pushes": 6,
+  "expansions": 15,
+  "level": 3
+ },
+ {
+  "size": "10x7",
+  "boxes": 2,
+  "min_pushes": 7,
+  "expansions": 19,
+  "level": 4
+ },
+ {
+  "size": "9x6",
+  "boxes": 2,
+  "min_pushes": 8,
+  "expansions": 51,
+  "level": 5
+ },
+ {
+  "size": "11x8",
+  "boxes": 3,
+  "min_pushes": 9,
+  "expansions": 59,
+  "level": 6
+ },
+ {
+  "size": "10x8",
+  "boxes": 3,
+  "min_pushes": 12,
+  "expansions": 303,
+  "level": 7
+ },
+ {
+  "size": "12x9",
+  "boxes": 4,
+  "min_pushes": 12,
+  "expansions": 319,
+  "level": 8
+ },
+ {
+  "size": "12x8",
+  "boxes": 4,
+  "min_pushes": 14,
+  "expansions": 860,
+  "level": 9
+ },
+ {
+  "size": "11x8",
+  "boxes": 3,
+  "min_pushes": 15,
+  "expansions": 1106,
+  "level": 10
+ },
+ {
+  "size": "10x7",
+  "boxes": 2,
+  "min_pushes": 6,
+  "expansions": 15,
+  "level": 11
+ },
+ {
+  "size": "10x6",
+  "boxes": 2,
+  "min_pushes": 6,
+  "expansions": 23,
+  "level": 12
+ },
+ {
+  "size": "9x7",
+  "boxes": 3,
+  "min_pushes": 6,
+  "expansions": 23,
+  "level": 13
+ },
+ {
+  "size": "8x8",
+  "boxes": 3,
+  "min_pushes": 6,
+  "expansions": 27,
+  "level": 14
+ },
+ {
+  "size": "9x8",
+  "boxes": 3,
+  "min_pushes": 6,
+  "expansions": 63,
+  "level": 15
+ },
+ {
+  "size": "9x6",
+  "boxes": 3,
+  "min_pushes": 6,
+  "expansions": 35,
+  "level": 16
+ },
+ {
+  "size": "8x6",
+  "boxes": 3,
+  "min_pushes": 6,
+  "expansions": 49,
+  "level": 17
+ },
+ {
+  "size": "8x6",
+  "boxes": 2,
+  "min_pushes": 7,
+  "expansions": 40,
+  "level": 18
+ },
+ {
+  "size": "10x7",
+  "boxes": 3,
+  "min_pushes": 7,
+  "expansions": 29,
+  "level": 19
+ },
+ {
+  "size": "10x6",
+  "boxes": 3,
+  "min_pushes": 7,
+  "expansions": 25,
+  "level": 20
+ },
+ {
+  "size": "10x7",
+  "boxes": 3,
+  "min_pushes": 7,
+  "expansions": 63,
+  "level": 21
+ },
+ {
+  "size": "9x8",
+  "boxes": 2,
+  "min_pushes": 8,
+  "expansions": 35,
+  "level": 22
+ },
+ {
+  "size": "10x8",
+  "boxes": 2,
+  "min_pushes": 8,
+  "expansions": 87,
+  "level": 23
+ },
+ {
+  "size": "9x8",
+  "boxes": 3,
+  "min_pushes": 8,
+  "expansions": 47,
+  "level": 24
+ },
+ {
+  "size": "10x8",
+  "boxes": 2,
+  "min_pushes": 9,
+  "expansions": 74,
+  "level": 25
+ },
+ {
+  "size": "8x7",
+  "boxes": 3,
+  "min_pushes": 9,
+  "expansions": 135,
+  "level": 26
+ },
+ {
+  "size": "8x7",
+  "boxes": 3,
+  "min_pushes": 9,
+  "expansions": 223,
+  "level": 27
+ },
+ {
+  "size": "10x7",
+  "boxes": 3,
+  "min_pushes": 11,
+  "expansions": 75,
+  "level": 28
+ },
+ {
+  "size": "9x8",
+  "boxes": 3,
+  "min_pushes": 11,
+  "expansions": 137,
+  "level": 29
+ },
+ {
+  "size": "9x8",
+  "boxes": 3,
+  "min_pushes": 12,
+  "expansions": 79,
+  "level": 30
+ },
+ {
+  "size": "9x9",
+  "boxes": 3,
+  "min_pushes": 12,
+  "expansions": 246,
+  "level": 31
+ },
+ {
+  "size": "11x9",
+  "boxes": 3,
+  "min_pushes": 12,
+  "expansions": 407,
+  "level": 32
+ },
+ {
+  "size": "11x8",
+  "boxes": 4,
+  "min_pushes": 12,
+  "expansions": 221,
+  "level": 33
+ },
+ {
+  "size": "11x9",
+  "boxes": 4,
+  "min_pushes": 12,
+  "expansions": 350,
+  "level": 34
+ },
+ {
+  "size": "9x8",
+  "boxes": 4,
+  "min_pushes": 12,
+  "expansions": 194,
+  "level": 35
+ },
+ {
+  "size": "11x7",
+  "boxes": 4,
+  "min_pushes": 12,
+  "expansions": 267,
+  "level": 36
+ },
+ {
+  "size": "11x9",
+  "boxes": 4,
+  "min_pushes": 12,
+  "expansions": 575,
+  "level": 37
+ },
+ {
+  "size": "11x8",
+  "boxes": 4,
+  "min_pushes": 12,
+  "expansions": 429,
+  "level": 38
+ },
+ {
+  "size": "10x9",
+  "boxes": 4,
+  "min_pushes": 12,
+  "expansions": 1101,
+  "level": 39
+ },
+ {
+  "size": "10x7",
+  "boxes": 4,
+  "min_pushes": 12,
+  "expansions": 775,
+  "level": 40
+ },
+ {
+  "size": "10x7",
+  "boxes": 3,
+  "min_pushes": 13,
+  "expansions": 171,
+  "level": 41
+ },
+ {
+  "size": "10x8",
+  "boxes": 3,
+  "min_pushes": 13,
+  "expansions": 247,
+  "level": 42
+ },
+ {
+  "size": "9x7",
+  "boxes": 3,
+  "min_pushes": 13,
+  "expansions": 148,
+  "level": 43
+ },
+ {
+  "size": "9x9",
+  "boxes": 3,
+  "min_pushes": 13,
+  "expansions": 294,
+  "level": 44
+ },
+ {
+  "size": "10x9",
+  "boxes": 3,
+  "min_pushes": 13,
+  "expansions": 457,
+  "level": 45
+ },
+ {
+  "size": "11x9",
+  "boxes": 3,
+  "min_pushes": 13,
+  "expansions": 750,
+  "level": 46
+ },
+ {
+  "size": "10x9",
+  "boxes": 4,
+  "min_pushes": 13,
+  "expansions": 279,
+  "level": 47
+ },
+ {
+  "size": "11x8",
+  "boxes": 3,
+  "min_pushes": 13,
+  "expansions": 1109,
+  "level": 48
+ },
+ {
+  "size": "11x8",
+  "boxes": 4,
+  "min_pushes": 13,
+  "expansions": 575,
+  "level": 49
+ },
+ {
+  "size": "10x8",
+  "boxes": 4,
+  "min_pushes": 13,
+  "expansions": 494,
+  "level": 50
+ },
+ {
+  "size": "11x9",
+  "boxes": 3,
+  "min_pushes": 14,
+  "expansions": 440,
+  "level": 51
+ },
+ {
+  "size": "10x9",
+  "boxes": 4,
+  "min_pushes": 14,
+  "expansions": 725,
+  "level": 52
+ },
+ {
+  "size": "9x8",
+  "boxes": 3,
+  "min_pushes": 15,
+  "expansions": 275,
+  "level": 53
+ },
+ {
+  "size": "11x8",
+  "boxes": 4,
+  "min_pushes": 15,
+  "expansions": 1317,
+  "level": 54
+ },
+ {
+  "size": "11x8",
+  "boxes": 4,
+  "min_pushes": 15,
+  "expansions": 1647,
+  "level": 55
+ },
+ {
+  "size": "11x9",
+  "boxes": 3,
+  "min_pushes": 16,
+  "expansions": 511,
+  "level": 56
+ },
+ {
+  "size": "12x10",
+  "boxes": 5,
+  "min_pushes": 16,
+  "expansions": 568,
+  "level": 57
+ },
+ {
+  "size": "12x9",
+  "boxes": 5,
+  "min_pushes": 16,
+  "expansions": 995,
+  "level": 58
+ },
+ {
+  "size": "11x10",
+  "boxes": 5,
+  "min_pushes": 16,
+  "expansions": 1021,
+  "level": 59
+ },
+ {
+  "size": "12x9",
+  "boxes": 5,
+  "min_pushes": 16,
+  "expansions": 1799,
+  "level": 60
+ },
+ {
+  "size": "11x11",
+  "boxes": 5,
+  "min_pushes": 16,
+  "expansions": 3142,
+  "level": 61
+ },
+ {
+  "size": "12x11",
+  "boxes": 5,
+  "min_pushes": 16,
+  "expansions": 6810,
+  "level": 62
+ },
+ {
+  "size": "11x11",
+  "boxes": 5,
+  "min_pushes": 17,
+  "expansions": 907,
+  "level": 63
+ },
+ {
+  "size": "12x11",
+  "boxes": 5,
+  "min_pushes": 17,
+  "expansions": 2512,
+  "level": 64
+ },
+ {
+  "size": "11x8",
+  "boxes": 4,
+  "min_pushes": 17,
+  "expansions": 3189,
+  "level": 65
+ },
+ {
+  "size": "13x9",
+  "boxes": 5,
+  "min_pushes": 17,
+  "expansions": 3275,
+  "level": 66
+ },
+ {
+  "size": "13x9",
+  "boxes": 6,
+  "min_pushes": 17,
+  "expansions": 3905,
+  "level": 67
+ },
+ {
+  "size": "12x11",
+  "boxes": 6,
+  "min_pushes": 18,
+  "expansions": 863,
+  "level": 68
+ },
+ {
+  "size": "10x8",
+  "boxes": 4,
+  "min_pushes": 18,
+  "expansions": 1748,
+  "level": 69
+ },
+ {
+  "size": "10x8",
+  "boxes": 4,
+  "min_pushes": 18,
+  "expansions": 3288,
+  "level": 70
+ },
+ {
+  "size": "11x9",
+  "boxes": 5,
+  "min_pushes": 18,
+  "expansions": 2631,
+  "level": 71
+ },
+ {
+  "size": "13x11",
+  "boxes": 5,
+  "min_pushes": 19,
+  "expansions": 527,
+  "level": 72
+ },
+ {
+  "size": "11x11",
+  "boxes": 6,
+  "min_pushes": 18,
+  "expansions": 5551,
+  "level": 73
+ },
+ {
+  "size": "12x9",
+  "boxes": 6,
+  "min_pushes": 18,
+  "expansions": 3989,
+  "level": 74
+ },
+ {
+  "size": "11x9",
+  "boxes": 5,
+  "min_pushes": 19,
+  "expansions": 1034,
+  "level": 75
+ },
+ {
+  "size": "13x9",
+  "boxes": 5,
+  "min_pushes": 19,
+  "expansions": 2521,
+  "level": 76
+ },
+ {
+  "size": "13x11",
+  "boxes": 5,
+  "min_pushes": 19,
+  "expansions": 3391,
+  "level": 77
+ },
+ {
+  "size": "11x10",
+  "boxes": 6,
+  "min_pushes": 19,
+  "expansions": 6327,
+  "level": 78
+ },
+ {
+  "size": "13x11",
+  "boxes": 5,
+  "min_pushes": 20,
+  "expansions": 2789,
+  "level": 79
+ },
+ {
+  "size": "12x10",
+  "boxes": 6,
+  "min_pushes": 20,
+  "expansions": 997,
+  "level": 80
+ },
+ {
+  "size": "11x11",
+  "boxes": 5,
+  "min_pushes": 20,
+  "expansions": 2719,
+  "level": 81
+ },
+ {
+  "size": "12x10",
+  "boxes": 6,
+  "min_pushes": 20,
+  "expansions": 1431,
+  "level": 82
+ },
+ {
+  "size": "13x11",
+  "boxes": 6,
+  "min_pushes": 20,
+  "expansions": 5607,
+  "level": 83
+ },
+ {
+  "size": "12x11",
+  "boxes": 6,
+  "min_pushes": 20,
+  "expansions": 4714,
+  "level": 84
+ },
+ {
+  "size": "11x11",
+  "boxes": 6,
+  "min_pushes": 21,
+  "expansions": 441,
+  "level": 85
+ },
+ {
+  "size": "12x10",
+  "boxes": 6,
+  "min_pushes": 20,
+  "expansions": 7181,
+  "level": 86
+ },
+ {
+  "size": "12x10",
+  "boxes": 6,
+  "min_pushes": 20,
+  "expansions": 6479,
+  "level": 87
+ },
+ {
+  "size": "9x9",
+  "boxes": 4,
+  "min_pushes": 21,
+  "expansions": 3796,
+  "level": 88
+ },
+ {
+  "size": "13x10",
+  "boxes": 5,
+  "min_pushes": 21,
+  "expansions": 4650,
+  "level": 89
+ },
+ {
+  "size": "12x11",
+  "boxes": 5,
+  "min_pushes": 21,
+  "expansions": 5273,
+  "level": 90
+ },
+ {
+  "size": "12x10",
+  "boxes": 5,
+  "min_pushes": 21,
+  "expansions": 6967,
+  "level": 91
+ },
+ {
+  "size": "13x10",
+  "boxes": 5,
+  "min_pushes": 22,
+  "expansions": 1233,
+  "level": 92
+ },
+ {
+  "size": "13x10",
+  "boxes": 5,
+  "min_pushes": 23,
+  "expansions": 359,
+  "level": 93
+ },
+ {
+  "size": "12x11",
+  "boxes": 6,
+  "min_pushes": 22,
+  "expansions": 3834,
+  "level": 94
+ },
+ {
+  "size": "13x11",
+  "boxes": 6,
+  "min_pushes": 22,
+  "expansions": 6999,
+  "level": 95
+ },
+ {
+  "size": "12x10",
+  "boxes": 5,
+  "min_pushes": 23,
+  "expansions": 2000,
+  "level": 96
+ },
+ {
+  "size": "13x10",
+  "boxes": 6,
+  "min_pushes": 23,
+  "expansions": 8347,
+  "level": 97
+ },
+ {
+  "size": "11x11",
+  "boxes": 5,
+  "min_pushes": 24,
+  "expansions": 8038,
+  "level": 98
+ },
+ {
+  "size": "12x10",
+  "boxes": 5,
+  "min_pushes": 24,
+  "expansions": 8751,
+  "level": 99
+ }
+]

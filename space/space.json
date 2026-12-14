@@ -1,0 +1,8 @@
+{
+  "description": "A Sokoban box-pushing puzzle game the user plays in a space, with levels, progress saving, and switchable visual themes.",
+  "entry": "client/dist/index.html",
+  "name": "推箱子",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "tui-xiang-zi"
+}
